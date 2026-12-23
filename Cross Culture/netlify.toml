@@ -1,2 +1,9 @@
 [build]
   publish = "Notes section"
+
+# Private notes sit inside the published folder, so keep them off the live site.
+[[redirects]]
+  from = "/internal/*"
+  to = "/404.html"
+  status = 404
+  force = true

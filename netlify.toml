@@ -1,0 +1,5 @@
+# The site lives in the "Cross Culture" folder. This overrides the base
+# directory saved in the Netlify project settings.
+# The publish folder and other rules are in "Cross Culture/netlify.toml".
+[build]
+  base = "Cross Culture"
