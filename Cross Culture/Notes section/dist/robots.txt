@@ -1,0 +1,4 @@
+# Test deploy. Keeps crawlers out even on hosts that ignore _headers.
+# Delete this file (and the X-Robots-Tag / <meta name="robots"> tag) when you launch.
+User-agent: *
+Disallow: /

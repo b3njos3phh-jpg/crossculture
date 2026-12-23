@@ -1,0 +1,229 @@
+No code
+Only used fully for mockup
+
+
+IMPORTANT TO WORK ON RIGHT Now
+- the buying system (qr, gform, etc) (already done but need to put in qr to the gform link, so find out how to generate qr that leads to a gform)
+- Think of the homepage design
+- the New Creation tee should be named differently
+- What to put on the big navy canvas on the "About" section
+
+
+
+
+------------------------------------------------
+LOGO   Home Shop About Collection Contact   Cart
+------------------------------------------------
+
+              HERO IMAGE
+
+           MADE TO REPRESENT
+
+     [ Shop Now ]   [ Our Story ]
+
+------------------------------------------------
+
+        FEATURED COLLECTION
+
+ [Product] [Product] [Product] [Product]
+
+------------------------------------------------
+
+          OUR MISSION
+
+ Image                    Text
+
+------------------------------------------------
+
+          ROMANS 12:2
+
+------------------------------------------------
+
+       LIFESTYLE GALLERY
+
+ [] [] [] []
+ [] [] [] []
+
+------------------------------------------------
+
+      NEWSLETTER SIGN-UP
+
+------------------------------------------------
+
+             FOOTER
+
+
+
+
+
+
+
+
+
+Project Overview
+Project Name: Cross Culture Website
+Purpose:To create a modern, premium website that represents Cross Culture—a Christian streetwear brand focused on inspiring teenagers and young adults to boldly live out their faith through fashion.
+
+Target Audience
+* Teenagers (13–20 years old)
+* Church youth
+* Streetwear enthusiasts
+* Basketball community
+* Young Christians in Indonesia
+
+Brand Personality
+The website should feel:
+* Modern
+* Premium
+* Bold
+* Clean
+* Authentic
+* Christ-centered
+* Youthful
+The design should resemble modern clothing brands rather than a traditional church website.
+
+Color Palette
+Primary Color
+* Navy Blue (#0F2747)
+Secondary Color
+* White (#FFFFFF)
+Accent Color
+* Warm Beige (#F4F0EA)
+Text
+* Near Black (#1A1A1A)
+
+Typography
+Heading Font
+* Manrope
+* Large
+* Bold
+* Clean
+Body Font
+* Inter
+* Easy to read
+* Modern
+
+Website Structure
+Navigation Bar
+* Home
+* Shop
+* Collections
+* About
+* Contact
+Right Side
+* Search
+* Shopping Bag
+
+Homepage Layout
+Hero Section
+Purpose:Create a strong first impression.
+Contains:
+* Full-screen background
+* Main slogan
+* Short description
+* Shop Now button
+* Our Story button
+Possible quote:
+Faith Worn Boldly.
+
+Featured Collection
+Displays:
+* New arrivals
+* Best sellers
+* Hover animation
+* Quick View
+
+Mission Section
+Explains:
+* Why Cross Culture exists
+* Brand purpose
+* Vision
+
+Scripture Section
+Centered Bible verse that supports the brand identity.
+Example:
+Romans 12:2
+
+Lifestyle Gallery
+Images showing:
+* Basketball
+* Church
+* Friends
+* Daily life
+* Streetwear
+Purpose:Show that faith is lived daily.
+
+Newsletter
+Email signup
+Purpose:
+* Notify customers of new drops
+* Build community
+
+Footer
+Contains:
+* Logo
+* Navigation
+* Instagram
+* TikTok
+* Email
+* Copyright
+
+Design Direction
+The website should emphasize:
+Large typography
+Minimal text
+Lots of white space
+Smooth animations
+Modern layouts
+Premium clothing photography
+Simple navigation
+
+User Flow
+Visitor opens website
+↓
+Views Hero section
+↓
+Clicks Shop Collection
+↓
+Browses products
+↓
+Views product details
+↓
+Adds item to cart
+↓
+Checkout
+
+Future Pages
+* Product Details
+* Shopping Cart
+* Checkout
+* FAQ
+* Returns Policy
+* Shipping Policy
+* Journal / Blog
+* Community Events
+
+Features
+* Responsive design
+* Mobile friendly
+* Search function
+* Shopping cart
+* Quick View
+* Newsletter
+* Smooth scrolling
+* Hover animations
+
+Inspiration
+Design inspiration:
+* Nike
+* Fear of God Essentials
+* Bucket Squad
+* Minimal luxury streetwear brands
+
+Goals
+The website should make visitors feel:
+* Inspired
+* Confident
+* Connected
+* Curious
+* Proud to represent their faith
